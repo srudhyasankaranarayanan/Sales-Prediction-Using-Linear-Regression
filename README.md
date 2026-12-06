@@ -2,9 +2,8 @@
 
 ## Introduction
 
-### This project is about using Simple Linear Regression to study data and make predictions with Python.
-
-### I used the Sample Superstore dataset to understand how one numerical value can affect another. The project includes data analysis, model training, prediction, and visualization.
+This project is about using Simple Linear Regression to study data and make predictions with Python.
+I used the Sample Superstore dataset to understand how one numerical value can affect another. The project includes data analysis, model training, prediction, and visualization.
 
 ## Project Purpose
 - To learn how Linear Regression works.
@@ -15,11 +14,11 @@
 
 ## Dataset
 
-### Dataset Name: Sample Superstore
+Dataset Name: Sample Superstore
 
-### This dataset contains details about store sales and business performance.
+This dataset contains details about store sales and business performance.
 
-### Some important columns are:
+Some important columns are:
 
 - Column	Meaning
 - Sales	Money earned from sales
@@ -30,9 +29,7 @@
 - Region	Sales location
 - About the Algorithm
 
-### Simple Linear Regression is a machine learning method used to predict values by finding a relationship between two variables.
-
-### It uses a straight line to show how the values are connected.
+Simple Linear Regression is a machine learning method used to predict values by finding a relationship between two variables.It uses a straight line to show how the values are connected.
 
 ## Formula:
 
@@ -52,9 +49,23 @@
 - Scikit-learn
 - Jupyter Notebook
 
-  ## Project Implementation
+## Project Structure
 
-### The project follows these steps:
+Sales- Prediction-Using -Linear-Regression/
+│
+├── simple_linear_regression.ipynb
+│   └── Notebook containing data analysis and regression model
+│
+├── Sample - Superstore.csv
+│   └── Dataset used for the project
+│
+└── README.md
+    └── Project description and documentation
+
+
+## Project Implementation
+
+The project follows these steps:
 
 - Import Python libraries.
 - Load the Superstore dataset.
@@ -78,7 +89,7 @@
 
 ## What I Learned
 
-### While working on this project, I learned:
+While working on this project, I learned:
 - How to handle data using Pandas.
 - How to build a machine learning model.
 - How Linear Regression makes predictions.
@@ -87,7 +98,7 @@
 
 ##   Applications
 
-### Linear Regression can be useful for:
+Linear Regression can be useful for:
 
 - Sales prediction.
 - Business analysis.
@@ -96,6 +107,7 @@
 - Finding trends in data.
 
 ## Limitations
+
 - It works best with linear relationships.
 - Outliers can affect the results.
 - It uses only one input variable.
@@ -103,11 +115,9 @@
 
 ## Conclusion
 
-### This project gave me a basic understanding of machine learning and how Linear Regression works with real-world data.
-
-### By using Python and the Sample Superstore dataset, I gained practical experience in data analysis, model building, and prediction.
-
-### It is a small step towards learning more machine learning concepts and algorithms.
+This project gave me a basic understanding of machine learning and how Linear Regression works with real-world data.
+By using Python and the Sample Superstore dataset, I gained practical experience in data analysis, model building, and prediction.
+It is a small step towards learning more machine learning concepts and algorithms.
 
 
 ## Made with Python | Beginner Machine Learning Project
