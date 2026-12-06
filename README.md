@@ -51,6 +51,7 @@ Simple Linear Regression is a machine learning method used to predict values by 
 
 ## Project Structure
 
+```text
 Sales- Prediction-Using -Linear-Regression/
 │
 ├── simple_linear_regression.ipynb
@@ -61,7 +62,7 @@ Sales- Prediction-Using -Linear-Regression/
 │
 └── README.md
     └── Project description and documentation
-
+```
 
 ## Project Implementation
 
