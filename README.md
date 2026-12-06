@@ -15,6 +15,7 @@ I used the Sample Superstore dataset to understand how one numerical value can a
 ## Dataset
 
 Dataset Name: Sample Superstore
+Dataset Link: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
 
 This dataset contains details about store sales and business performance.
 
@@ -27,7 +28,8 @@ Some important columns are:
 - Discount	Discount given to customers
 - Category	Product type
 - Region	Sales location
-- About the Algorithm
+
+ ## About the Algorithm
 
 Simple Linear Regression is a machine learning method used to predict values by finding a relationship between two variables.It uses a straight line to show how the values are connected.
 
